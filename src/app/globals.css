@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 14, 165, 233;
+    --primary-dark: 2, 132, 199;
+    --accent: 20, 184, 166;
+    --surface: 248, 250, 252;
+    --text-main: 15, 23, 42;
+    --text-muted: 100, 116, 139;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-text-main;
+}
+
+.container {
+  @apply max-w-7xl mx-auto;
+}
